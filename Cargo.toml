@@ -1,0 +1,19 @@
+[package]
+name = "open-health-w"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Runtimes asynchrones et utilitaires
+tokio = { version = "1", features = ["full"] }
+async-trait = "0.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest = { version = "0.13", features = ["json"] }
+
+# Stockage et base embarquée
+sled = "0.34"
+
+# Traitement de fichiers et utilitaires
+pdf-extract = "0.10"
+walkdir = "2" # Utile si tu veux scanner un dossier de PDF plus tard
